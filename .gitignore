@@ -11,6 +11,7 @@ server/tmp
 client/out-tsc
 server/out-tsc
 server/build
+client/.angular
 # Only exists if Bazel was run
 /bazel-out
 
@@ -32,7 +33,6 @@ speed-measure-plugin*.json
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -60,3 +60,5 @@ Thumbs.db
 /restservice/venv
 *.pyc
 db.sqlite3
+config.bat
+node_modules
