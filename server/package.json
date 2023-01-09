@@ -5,7 +5,7 @@
   "scripts": {
     "devRest": "node build/rest-service.js",
     "tsc": "tsc",
-    "build": "tsc && npm run copy:assets",
+    "build": "node init && tsc && npm run copy:assets",
     "copy:assets": "cp -r src/assets/ build/assets ",
     "tscRun": "tsc && npm run copy:assets && npm run devRest"
   },
